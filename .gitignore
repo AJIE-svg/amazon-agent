@@ -1,0 +1,17 @@
+.env
+.venv/
+.playwright-browsers/
+.agents/
+.codex/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/*.log
+data/raw.json
+output/*.xlsx
+output/*.md
+output/*.png
+output/page.html
+output/screenshots/
